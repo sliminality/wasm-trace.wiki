@@ -2,6 +2,7 @@ A collection of relevant links and discussions.
 
 - [Nick's gist](https://gist.github.com/fitzgen/34073d61f2c358f2b35038fa263b74a3): original project description
 - [WebAssembly Debugging Capabilities](https://fitzgen.github.io/wasm-debugging-capabilities/): enumerates functional requirements and nice-to-haves for WASM debugging.
+- [WebAssembly Stack Model](https://docs.google.com/document/d/1CieRxPy3Fp62LQdtWfhymikb_veZI7S9MnuCZw7biII/edit) and this [discussion](https://github.com/WebAssembly/binaryen/issues/663)
 
 Thinking roughly about this section of the [original gist](https://gist.github.com/fitzgen/34073d61f2c358f2b35038fa263b74a3):
 
